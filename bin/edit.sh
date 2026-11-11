@@ -18,6 +18,7 @@ if [[ -z $1 ]]; then
 fi
 CARREL=$1
 
+# initialize, do the work, and done
 LEXICON="$(rdr get)/$CARREL/$ETC/$LEXICON"
-
 $EDITOR $LEXICON
+exit

@@ -5,7 +5,7 @@
 # Eric Lease Morgan <emorgan@nd.edu>
 # (c) University of Notre Dame; distributed under a GNU Public License
 
-# July 11, 2024 - first real cut
+# July 11, 2024 - first real cut; needs a front-end
 
 
 # configure

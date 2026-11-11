@@ -1,9 +1,14 @@
 #!/usr/bin/env python
 
+# lexicon2vectors.py - given a carrel and an integer (i), output words and their i similar words in the form of an edges table; useful for visualizing clusters of lexicon words
+
+# Eric Lease Morgan <eric_morgan@infomotions.com>
+# (c) Infomotions, LLC; distributed under a GNU Public License
+
+# November 11, 2026 - first documentation but written more than a year ago
+
 
 # configure
-#LEXICON = '/shared/reader-patron-library/ericleasemorgan/philosophers-works/etc/lexicon.txt'
-#TOPN    = 128
 HEADER  = [ 'source', 'target', 'weight' ]
 LIBRARY = 'localLibrary'
 

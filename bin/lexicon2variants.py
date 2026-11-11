@@ -1,6 +1,6 @@
 #!/usr/bin/env python
 
-# lexicon2variants.py - given a carrel, output variants of it's lexicon words
+# lexicon2variants.py - given a carrel, output morphological varients of it's lexicon words
 
 # Eric Lease Morgan <emorgan@nd.edu>
 # (c) University of Notre Dame; distributed under a GNU Public License
@@ -31,7 +31,7 @@ cursor             = connection.cursor()
 cursor.row_factory = Row
 with open( library/carrel/ETC/LEXICON ) as handle: lexicon = sorted( handle.read().splitlines() )
 
-# process each word in the given lexicon; create a list of variants
+# process each word in the given lexicon; create a list of morphological variants
 variants = []
 length   = str( len( lexicon ) )
 for index, word in enumerate( lexicon ) :
@@ -58,7 +58,6 @@ for index, word in enumerate( lexicon ) :
 
 # normalize, output, and done
 variants = sorted( list( set( variants ) ) )
-print()
 [ print( variant ) for variant in variants ]
 exit()
 

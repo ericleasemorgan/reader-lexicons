@@ -30,7 +30,5 @@ LEXICON=$(rdr get)/$CARREL/$ETC/$LEXICON
 WORDS="$WORD\n"$(rdr semantics $CARREL -q $WORD -s $DEPTH | cut -f1)
 
 # output and done
-#RESULTS=$( echo "$NOUNS" | sort | sed "s/$/;/" | tr '\n' ' ' )
-#echo "Nouns: $RESULTS" >&2
-echo -e "$WORDS" | uniq > $LEXICON
+echo -e "$WORDS" | sort | uniq > $LEXICON
 exit

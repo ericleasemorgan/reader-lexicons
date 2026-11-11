@@ -2,6 +2,11 @@
 
 # lexicon2related.sh - a front-end to lexicon2related.py
 
+# Eric Lease Morgan <eric_morgan@infomotions.com>
+# (c) Infomotions, LLC; distributed under a GNU Public License
+
+# November 11, 2026 - first documentation but written more than a year ago
+
 
 # configure
 LEXICON2RELATED='./bin/lexicon2related.py'

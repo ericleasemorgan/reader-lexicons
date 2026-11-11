@@ -28,7 +28,5 @@ LEXICON=$(rdr get)/$CARREL/$ETC/$LEXICON
 KEYWORDS=$(rdr wrd $CARREL -c | head -n $DEPTH | cut -f1)
 
 # output and done
-RESULTS=$( echo "$KEYWORDS" | sort | sed "s/$/;/" | tr '\n' ' ' )
-echo "Keywords: $RESULTS" >&2
 echo -e "$KEYWORDS" | sort | uniq > $LEXICON
 exit
