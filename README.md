@@ -25,11 +25,11 @@ Some of the scripts in the bin directory are used to modify and enhance existing
 
 * `./bin/lexicon2related.py` - given the name of a study carrel, output lexicon words and their semantically similar words; rooted in the concept of word embedding, this script identifies words often used in the "same breath" as the given word; for example, if the given word is "love", then a semantically related word might be "relationship"
 
-* `./bin/lexicon2related.sh` - a front-end to lexicon2related.py; ; actually updates the lexicon whereas `./bin/lexicon2related.py` simply outputs the result
+* `./bin/lexicon2related.sh` - a front-end to lexicon2related.py;  actually updates the lexicon whereas `./bin/lexicon2related.py` simply outputs the result
 
 * `./bin/lexicon2synonyms.py` - given the name of a study carrel, use WordNet to identify and output synonyms of lexicon words; this script will most likely output words not necessarily found in a study carrel, but might still be useful
 
-* `./bin/lexicon2synonyms.sh` - a front-end to lexicon2synonyms.py; ; actually updates the lexicon whereas `./bin/lexicon2synonyms.py` simply outputs the result
+* `./bin/lexicon2synonyms.sh` - a front-end to lexicon2synonyms.py; actually updates the lexicon whereas `./bin/lexicon2synonyms.py` simply outputs the result
 
 
 The balance of the scripts in the bin directory output network graph files used to evaluate and visualize characteristics of a lexicon. These scripts are both cool and kewl; these scripts can be used to illustrate features, shapes, and relationships between items in a lexicon. After you run these scripts and import them into something like [Gephi](https://gephi.org), you will be able to describe your lexicon in nuanced ways. For example, you will be able to identify both strengths and weaknesses of a lexicon:
