@@ -2,6 +2,7 @@
 
 This folder/directory contains a set of Bash shell and Python scripts used to create and enhance lexicons -- lists of desirable words rooted in Distant Reader study carrels. As such, these lexicons are kinda, sorta the complements to or the inverses of stop words. They are intended to model desirable ideas and concepts, and they are intended to be used to query, filter, and describe sentences and documents in narrative corpora. The scripts exploit the [Distant Reader Toolbox](https://reader-toolbox.readthedocs.io), but the concepts behind these tools are apropos to any corpus and the investigation of it.
 
+See the blog posting too: [https://distantreader.org/blog/reader-rag/](https://distantreader.org/blog/reader-rag/)
 
 ## Creating Lexicons
 
@@ -60,5 +61,5 @@ Fun with data science, data science with words.
 
 ---
 Eric Lease Morgan &lt;eric_morgan@infomotions.com&gt;  
-December 3, 2026
+December 16, 2026
 
